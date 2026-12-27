@@ -1647,6 +1647,18 @@
     *{animation-duration:.001ms !important;transition-duration:.001ms !important}
     .new-flag{animation:none}
   }
+  /* 2026-12-27: new warehouse / container-loading photo gallery (39 real photos) */
+  .wh-new-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;margin:24px 0 10px}
+  .wh-new-head b{font-size:15.5px;font-weight:800;letter-spacing:-.015em;color:var(--ink)}
+  .wh-new-head span{font-size:12px;color:var(--muted)}
+  .wh-new-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .wh-tile-g{aspect-ratio:4/3;height:auto}
+  .wh-tile-g .wh-zoom{width:26px;height:26px;top:8px;right:8px}
+  .wh-tile-g .wh-zoom svg{width:12px;height:12px}
+  .wh-tile-g .wh-cap{padding:10px 12px 11px}
+  .wh-tile-g .wh-cap b{font-size:12.5px;line-height:1.25}
+  .wh-tile-g .wh-cap span{display:none}
+  @media (max-width:900px){.wh-new-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.wh-tile-g .wh-cap b{font-size:11.5px}.wh-tile-g .wh-zoom{width:22px;height:22px;top:6px;right:6px}}
 
   /* ---------- site family switch (2026-12-27): premiumkr.com · mobile.premiumkr.com · retail.premiumkr.com ---------- */
   .site-switch{background:#0c1f31;border-bottom:1px solid rgba(255,255,255,.10);color:#cfe0f0;font-size:12.5px;font-weight:700}
